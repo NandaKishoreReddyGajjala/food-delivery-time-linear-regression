@@ -4,6 +4,10 @@ The most basic regression project: predict **how long a food delivery takes (min
 from **how far it travels (km)** with a one-feature `LinearRegression`, plus a
 Streamlit app for interactive predictions.
 
+**Live app:** https://food-delivery-time-linear-regression.streamlit.app ·
+**Kaggle notebook:** https://www.kaggle.com/code/nandakishorereddy1/food-delivery-time-simple-linear-regression ·
+**Kaggle dataset:** https://www.kaggle.com/datasets/nandakishorereddy1/food-delivery-time-vs-distance
+
 The dataset is **synthetic** — I generated it myself from a known line so the model's
 output can be checked against the truth:
 
